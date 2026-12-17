@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.talha.icallmanagerpro'
+    compileSdk 35
+    defaultConfig { applicationId 'com.talha.icallmanagerpro'; minSdk 30; targetSdk 32; versionCode 1; versionName '1.0' }
+}
